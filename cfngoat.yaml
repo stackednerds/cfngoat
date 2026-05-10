@@ -78,7 +78,7 @@ Resources:
         Fn::Select:
           - "0"
           - Fn::GetAZs: ""
-      #Encrypted: False
+      Encrypted: true
       Size: 1
       Tags:
         - Key: Name
@@ -832,7 +832,7 @@ Resources:
             return false;
           }
           ?>
-          EnD
+          End
           sudo mv /tmp/index.php /var/www/html
           sudo chown root:root /var/www/html/index.php
 
@@ -1324,4 +1324,3 @@ Outputs:
   DBEndpoint:
     Description: DB Endpoint 
     Value: !Sub ${DefaultDB.Endpoint.Address}:{DefaultDB.Endpoint.Port}
-
